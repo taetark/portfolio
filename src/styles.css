@@ -131,3 +131,55 @@ html[data-font=readable] body{line-height:1.6}
 html[data-motion=on] .tab-out{opacity:0;transition:opacity .18s ease}
 html[data-motion=on] .tab-in .grid2 > *{animation:rise .6s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i,0)*90ms)}
 html[data-motion=on] .tabs button{transition:color .3s}
+/* Tool Stacks & Logos Grid */
+.logos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 48px 32px;
+  max-width: 960px;
+  margin: 40px auto 80px;
+  text-align: center;
+}
+
+.logos h3,
+.logos h4 {
+  font-family: 'Instrument Serif', serif;
+  font-weight: 400;
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.logos .row,
+.logos > div > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.logos img {
+  height: 76px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 14px;
+}
+
+.logos img.wide {
+  height: 44px;
+  width: auto;
+}
+
+:root[data-theme=dark] .logos img.chip {
+  background: #fffae2;
+  padding: 6px;
+  border-radius: 14px;
+}
+
+@media (max-width: 760px) {
+  .logos {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
