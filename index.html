@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Arien — Home</title>
+<script>(function(){var d=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g("theme");if(t==="dark"||t==="light")d.setAttribute("data-theme",t);
+var m=g("motion"),red=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+d.setAttribute("data-motion",m==="on"||m==="off"?m:(red?"off":"on"));
+if(g("contrast")==="high")d.setAttribute("data-contrast","high");
+if(g("font")==="readable")d.setAttribute("data-font","readable");
+if(g("links")==="underline")d.setAttribute("data-links","underline");
+var s=g("size");if(s==="2"||s==="3")d.setAttribute("data-size",s)})();</script>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;700&family=Host+Grotesk:wght@600;700&family=Instrument+Serif&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
