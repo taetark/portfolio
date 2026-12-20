@@ -4,12 +4,12 @@ import Reveal from '../components/Reveal.jsx'
 import ProjectCard from '../components/ProjectCard.jsx'
 import usePageTitle from '../components/usePageTitle.js'
 import { useSettings } from '../context/SettingsContext.jsx'
-import { projects, TABS } from '../data/projects.js'
+import { listFor, TABS } from '../data/projects.js'
 
 export default function Projects() {
   usePageTitle('Projects')
   const { state } = useSettings()
-  const [active, setActive] = useState('hack')
+  const [active, setActive] = useState('recent')
   const [leaving, setLeaving] = useState(false)
   const timer = useRef(null)
   useEffect(() => () => clearTimeout(timer.current), [])
@@ -26,7 +26,7 @@ export default function Projects() {
     }
   }
 
-  const list = projects.filter((p) => p.tab === active)
+  const list = listFor(active)
   return (
     <>
       <Link to="/">&lt; head back</Link>

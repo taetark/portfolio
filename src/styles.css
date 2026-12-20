@@ -180,3 +180,5 @@ html[data-motion=on] .tabs button{transition:color .3s}
     gap: 36px;
   }
 }
+
+.date{font:600 13px 'Host Grotesk',sans-serif;color:var(--navy-text);margin:6px 0 0;letter-spacing:.02em}

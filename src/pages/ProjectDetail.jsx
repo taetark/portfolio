@@ -2,7 +2,7 @@ import { Link, Navigate, useParams } from 'react-router-dom'
 import Reveal from '../components/Reveal.jsx'
 import MoreLink from '../components/MoreLink.jsx'
 import usePageTitle from '../components/usePageTitle.js'
-import { projects } from '../data/projects.js'
+import { sorted as projects } from '../data/projects.js'
 
 const SECTIONS = ['overview', 'my role', 'what i made']
 
@@ -24,6 +24,7 @@ export default function ProjectDetail() {
         <Reveal i={0}>
           <h1 style={{ marginTop: 32 }}>{p.title}</h1>
           <p className="serif">{subtitle}</p>
+          <p className="date">{p.date ? <time dateTime={p.date.iso}>{p.date.label}</time> : 'date coming soon'}</p>
           <p>{p.description}</p>
         </Reveal>
         <Reveal i={1}><div className="ph">{p.title} image</div></Reveal>
