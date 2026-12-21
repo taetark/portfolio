@@ -38,8 +38,8 @@ export default function About() {
 
       <Reveal as="h2">take a peek at my experience</Reveal>
       <div className="two">
-        <div style={{ alignSelf: 'start' }}><h3>Club Experience</h3><Timeline items={clubExperience} /></div>
         <div><h3>Work Experience</h3><Timeline items={workExperience} /></div>
+        <div style={{ alignSelf: 'start' }}><h3>Club Experience</h3><Timeline items={clubExperience} /></div>
       </div>
 
       <Reveal as="h2" className="center" style={{ marginBottom: 24 }}>all my tool stacks and skills</Reveal>
