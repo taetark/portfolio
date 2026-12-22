@@ -19,6 +19,7 @@ export const projects = [
     slug: 'trustline',
     date: d('Aug 2025', 202508, '2025-08'),
     media: {
+      mp4: 'trustline.mp4',
       gif: 'trustline-zoom.gif',
       poster: 'trustline-prototype.png',
       alt: 'Trustline app prototype on a phone',

@@ -30,22 +30,23 @@ export default function PrototypeVideo({ media }) {
     }
   }, [playing, media.gif])
 
-  // GIF mode: play naturally while motion is on & in view, swap to still frame when reduced motion is on
-  if (media.gif) {
+  // Prefer the crisp MP4 video on the detail page if available
+  if (media.mp4 || media.webm) {
     return (
       <figure className="proto">
-        <img ref={ref} className="proto-img" src={img(playing ? media.gif : media.poster)} alt={media.alt} />
+        <video ref={ref} muted loop playsInline preload="metadata" poster={img(media.poster)} aria-label={media.alt}>
+          {media.webm && <source src={img(media.webm)} type="video/webm" />}
+          <source src={img(media.mp4)} type="video/mp4" />
+        </video>
         {media.caption && <figcaption>{media.caption}</figcaption>}
       </figure>
     )
   }
 
+  // Otherwise fall back to GIF mode
   return (
     <figure className="proto">
-      <video ref={ref} muted loop playsInline preload="metadata" poster={img(media.poster)} aria-label={media.alt}>
-        {media.webm && <source src={img(media.webm)} type="video/webm" />}
-        <source src={img(media.mp4)} type="video/mp4" />
-      </video>
+      <img ref={ref} className="proto-img" src={img(playing ? media.gif : media.poster)} alt={media.alt} />
       {media.caption && <figcaption>{media.caption}</figcaption>}
     </figure>
   )
