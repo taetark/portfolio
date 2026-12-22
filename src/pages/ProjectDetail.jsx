@@ -28,7 +28,7 @@ export default function ProjectDetail() {
           <p className="date">{p.date ? <time dateTime={p.date.iso}>{p.date.label}</time> : 'date coming soon'}</p>
           <p>{p.description}</p>
         </Reveal>
-            <Reveal i={1}>{p.media ? <PrototypeVideo media={p.media} /> : <div className="ph">{p.title} image</div>}</Reveal>
+          <Reveal i={1}>{p.media ? <PrototypeVideo media={p.media} /> : <div className="ph">{p.title} image</div>}</Reveal>
       </div>
       <Reveal as="h2">the case <em>study</em></Reveal>
       <div className="grid3">
