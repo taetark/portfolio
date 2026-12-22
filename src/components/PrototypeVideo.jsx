@@ -21,14 +21,15 @@ export default function PrototypeVideo({ media }) {
 
   useEffect(() => {
     const v = ref.current
-    if (!v || media.gif) return
+    const isVideo = Boolean(media.mp4 || media.webm)
+    if (!v || !isVideo) return
     if (playing) {
       const p = v.play()
       if (p && p.catch) p.catch(() => {})
     } else {
       v.pause()
     }
-  }, [playing, media.gif])
+  }, [playing, media.mp4, media.webm])
 
   // Prefer the crisp MP4 video on the detail page if available
   if (media.mp4 || media.webm) {
