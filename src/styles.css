@@ -239,5 +239,17 @@ html[data-motion=on] .tabs button{transition:color .3s}
 :root[data-theme=dark] .cardimg {
   background: var(--ph);
 }
+.featuredimg {
+  width: 100%;
+  aspect-ratio: 351 / 296;
+  border-radius: 50px;
+  object-fit: contain;
+  background: #fff;
+  display: block;
+}
+
+:root[data-theme=dark] .featuredimg {
+  background: var(--ph);
+}
 
 .date{font:600 13px 'Host Grotesk',sans-serif;color:var(--navy-text);margin:6px 0 0;letter-spacing:.02em}

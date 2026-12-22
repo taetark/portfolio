@@ -1,10 +1,62 @@
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import Reveal from '../components/Reveal.jsx'
 import Doodle from '../components/Doodle.jsx'
 import MoreLink from '../components/MoreLink.jsx'
 import usePageTitle from '../components/usePageTitle.js'
+import { useSettings } from '../context/SettingsContext.jsx'
 import { projects, featuredSlugs } from '../data/projects.js'
 import { img } from '../lib.js'
+
+function FeaturedMedia({ media, title }) {
+  const { state } = useSettings()
+  const ref = useRef(null)
+  const [visible, setVisible] = useState(true)
+  const isVideo = Boolean(media?.mp4 || media?.webm)
+  const playing = state.motion === 'on' && visible
+
+  useEffect(() => {
+    const el = ref.current
+    if (!el || !('IntersectionObserver' in window)) return
+    const io = new IntersectionObserver(([en]) => setVisible(en.isIntersecting), { threshold: 0.35 })
+    io.observe(el)
+    return () => io.disconnect()
+  }, [])
+
+  useEffect(() => {
+    const v = ref.current
+    if (!v || !isVideo) return
+    if (playing) {
+      const p = v.play()
+      if (p && p.catch) p.catch(() => {})
+    } else {
+      v.pause()
+    }
+  }, [playing, isVideo])
+
+  if (!media) return <div className="ph">{title} image</div>
+
+  if (isVideo) {
+    return (
+      <video
+        ref={ref}
+        className="featuredimg"
+        muted
+        loop
+        playsInline
+        preload="auto"
+        poster={img(media.poster)}
+        aria-label={media.alt}
+      >
+        {media.webm && <source src={img(media.webm)} type="video/webm" />}
+        <source src={img(media.mp4)} type="video/mp4" />
+      </video>
+    )
+  }
+
+  const src = media.gif && state.motion === 'on' ? media.gif : media.poster
+  return <img ref={ref} className="featuredimg" src={img(src)} alt={media.alt} />
+}
 
 export default function Home() {
   usePageTitle('Home')
@@ -45,7 +97,7 @@ export default function Home() {
         <div className="grid3">
           {featured.map((p, i) => (
             <Reveal as="article" i={i} key={p.slug}>
-              <div className="ph">{p.featuredTitle || p.title} image</div>
+              <FeaturedMedia media={p.media} title={p.featuredTitle || p.title} />
               <h3 style={{ marginTop: 20 }}>{p.featuredTitle || p.title}</h3>
               <p className="serif">{p.tagline}</p>
               <MoreLink to={`/projects/${p.slug}`} label={`View more about ${p.featuredTitle || p.title}`} />
