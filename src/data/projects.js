@@ -33,8 +33,14 @@ export const projects = [
   },
   { slug: 'haven', date: d('Feb 2026', 202602, '2026-02'), title: 'Haven', event: 'HackED 2026', tab: 'hack', description: 'Haven is a web app used to check how accessible a building is based on accessibility guides', tagline: 'Making homes in Canada more accessible to all audiences' },
   { slug: 'guard-ready', date: d('Apr 2026', 202604, '2026-04'), title: 'Guard Ready', featuredTitle: 'GuardReady', event: 'DevCon 2026', tab: 'hack', description: soon, tagline: 'A web platform dedicated to helping ESL learners thrive in the security industry' },
-  { slug: 'wahkohtowin', date: d('May 2026', 202605, '2026-05'), title: 'Wâhkôhtowin', event: 'ColorStack 2026', tab: 'hack', description: soon },
-  { slug: 'lint', date: d('Mar 2026', 202603, '2026-03'), title: 'Lint', event: 'FigBuild 2026', tab: 'hack', description: soon },
+  { slug: 'wahkohtowin', date: d('May 2026', 202605, '2026-05'), media: {
+    poster: 'wakhatowin-poster.png',   // Still frame shown when Reduce Motion is on or before video loads
+    mp4: 'wakhatowin.mp4',             // Plays automatically on Home, Projects, and Detail pages
+    gif: 'wakhatowin.gif',          // Optional: only needed if you want a GIF fallback
+    alt: 'Wakhatowin prototype walkthrough showing ...',
+    caption: 'Prototype walkthrough, about X seconds ...',}, title: 'Wâhkôhtowin', event: 'ColorStack 2026', tab: 'hack', description: soon },
+  
+{ slug: 'lint', date: d('Mar 2026', 202603, '2026-03'), title: 'Lint', event: 'FigBuild 2026', tab: 'hack', description: soon },
   { slug: 'lockedin', date: d('Jan 2026', 202601, '2026-01'), title: 'Lockedin', event: 'nwHacks 2026', tab: 'hack', description: soon },
   { slug: 'natsite', date: d('Mar 2026 – Jun 2026', 202606, '2026-03'), title: 'NATSite', event: '', tab: 'work', description: soon },
   { slug: 'eht', date: d('Oct 2025 – Jun 2026', 202606, '2025-10'), title: 'EHT', event: '', tab: 'work', description: soon },
