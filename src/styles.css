@@ -226,5 +226,18 @@ html[data-motion=on] .tabs button{transition:color .3s}
 :root[data-theme=dark] .proto video {
   background: var(--ph);
 }
+.cardimg {
+  width: 100%;
+  aspect-ratio: 594 / 400;
+  border-radius: 32px 32px 0 0;
+  object-fit: contain;
+  background: #fff;
+  display: block;
+}
+
+/* Matches your dark mode background if toggled */
+:root[data-theme=dark] .cardimg {
+  background: var(--ph);
+}
 
 .date{font:600 13px 'Host Grotesk',sans-serif;color:var(--navy-text);margin:6px 0 0;letter-spacing:.02em}
