@@ -15,7 +15,21 @@ export const TABS = [
 
 // Add a project by adding one object here. A page for it appears automatically.
 export const projects = [
-  { slug: 'trustline', date: d('Aug 2025', 202508, '2025-08'), title: 'Trustline', event: 'Nat Ignite 2025', tab: 'hack', description: 'Trustline is a platform made to protect older adults from deep-fake voice scams', tagline: 'An app focused on protecting older adults from deep-fake voice scams' },
+    {
+    slug: 'trustline',
+    date: d('Aug 2025', 202508, '2025-08'),
+    media: {
+      gif: 'trustline-zoom.gif',
+      poster: 'trustline-prototype.png',
+      alt: 'Trustline app prototype on a phone',
+      caption: 'Prototype walkthrough, about 23 seconds. A person signs up with their phone number and a texted 6-digit code, adds their name and a caregiver to contact, reads the privacy screen, then presses the power button to turn scam call protection on.',
+    },
+    title: 'Trustline',
+    event: 'Nat Ignite 2025',
+    tab: 'hack',
+    description: 'Trustline is a platform made to protect older adults from deep-fake voice scams',
+    tagline: 'An app focused on protecting older adults from deep-fake voice scams',
+  },
   { slug: 'haven', date: d('Feb 2026', 202602, '2026-02'), title: 'Haven', event: 'HackED 2026', tab: 'hack', description: 'Haven is a web app used to check how accessible a building is based on accessibility guides', tagline: 'Making homes in Canada more accessible to all audiences' },
   { slug: 'guard-ready', date: d('Apr 2026', 202604, '2026-04'), title: 'Guard Ready', featuredTitle: 'GuardReady', event: 'DevCon 2026', tab: 'hack', description: soon, tagline: 'A web platform dedicated to helping ESL learners thrive in the security industry' },
   { slug: 'wahkohtowin', date: d('May 2026', 202605, '2026-05'), title: 'Wâhkôhtowin', event: 'ColorStack 2026', tab: 'hack', description: soon },

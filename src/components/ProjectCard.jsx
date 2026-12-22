@@ -1,11 +1,12 @@
 import MoreLink from './MoreLink.jsx'
+import { img } from '../lib.js'
 
 // full card used on the Projects page
 export default function ProjectCard({ project, index = 0 }) {
-  const { slug, title, event, description, date } = project
+  const { slug, title, event, description, date, media } = project
   return (
     <article style={{ '--i': index }}>
-      <div className="ph">{title} image</div>
+      {media ? <img className="cardimg" src={img(media.poster)} alt={media.alt} /> : <div className="ph">{title} image</div>}
       <div className="cap">
         <h3>{title}</h3>
         <small>{event}</small>

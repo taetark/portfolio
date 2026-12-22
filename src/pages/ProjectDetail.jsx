@@ -3,6 +3,7 @@ import Reveal from '../components/Reveal.jsx'
 import MoreLink from '../components/MoreLink.jsx'
 import usePageTitle from '../components/usePageTitle.js'
 import { sorted as projects } from '../data/projects.js'
+import PrototypeVideo from '../components/PrototypeVideo.jsx'
 
 const SECTIONS = ['overview', 'my role', 'what i made']
 
@@ -27,7 +28,7 @@ export default function ProjectDetail() {
           <p className="date">{p.date ? <time dateTime={p.date.iso}>{p.date.label}</time> : 'date coming soon'}</p>
           <p>{p.description}</p>
         </Reveal>
-        <Reveal i={1}><div className="ph">{p.title} image</div></Reveal>
+            <Reveal i={1}>{p.media ? <PrototypeVideo media={p.media} /> : <div className="ph">{p.title} image</div>}</Reveal>
       </div>
       <Reveal as="h2">the case <em>study</em></Reveal>
       <div className="grid3">
