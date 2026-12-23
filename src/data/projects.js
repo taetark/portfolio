@@ -40,7 +40,13 @@ export const projects = [
     alt: 'Wakhatowin prototype walkthrough showing ...',
     caption: 'Prototype walkthrough, about X seconds ...',}, title: 'Wâhkôhtowin', event: 'ColorStack 2026', tab: 'hack', description: soon },
   
-{ slug: 'lint', date: d('Mar 2026', 202603, '2026-03'), title: 'Lint', event: 'FigBuild 2026', tab: 'hack', description: soon },
+  { slug: 'kanatahub', date: d('Mar 2026', 202603, '2026-03'), title: 'KanataHub', event: 'AdaHacks 2026', tab: 'hack', description: soon, media: {
+      mp4: 'kanatahub.mp4',
+      gif: 'kanatahub.gif',
+      poster: 'kanatahub-poster.png',
+      alt: 'Trustline app prototype on laptop',
+      caption:'Protoype'} },  
+  { slug: 'lint', date: d('Mar 2026', 202603, '2026-03'), title: 'Lint', event: 'FigBuild 2026', tab: 'hack', description: soon },
   { slug: 'lockedin', date: d('Jan 2026', 202601, '2026-01'), title: 'Lockedin', event: 'nwHacks 2026', tab: 'hack', description: soon },
   { slug: 'natsite', date: d('Mar 2026 – Jun 2026', 202606, '2026-03'), title: 'NATSite', event: '', tab: 'work', description: soon },
   { slug: 'eht', date: d('Oct 2025 – Jun 2026', 202606, '2025-10'), title: 'EHT', event: '', tab: 'work', description: soon },
