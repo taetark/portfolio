@@ -47,7 +47,7 @@ export const projects = [
       alt: 'Trustline app prototype on laptop',
       caption:'Protoype'} },  
   { slug: 'lint', date: d('Mar 2026', 202603, '2026-03'), title: 'Lint', event: 'FigBuild 2026', tab: 'hack', description: soon, media: {
-    poster: lint-poster.png, alt: 'Lint photo prototype'
+    poster: lint-poster.png, alt: 'Lint photo prototype',
   } },
   { slug: 'lockedin', date: d('Jan 2026', 202601, '2026-01'), title: 'Lockedin', event: 'nwHacks 2026', tab: 'hack', description: soon },
   { slug: 'natsite', date: d('Mar 2026 – Jun 2026', 202606, '2026-03'), title: 'NATSite', event: '', tab: 'work', description: soon, media: {
