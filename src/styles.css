@@ -189,3 +189,5 @@ html[data-motion=on] .track::after { transition: left .25s; }
 html[data-motion=on] .tab-out { opacity: 0; transition: opacity .18s ease; }
 html[data-motion=on] .tab-in .grid2 > * { animation: rise .6s cubic-bezier(.2, .7, .2, 1) backwards; animation-delay: calc(var(--i, 0) * 90ms); }
 html[data-motion=on] .tabs button { transition: color .3s; }
+
+.skills .tool, .dot.tool { background: #3b6591; }
