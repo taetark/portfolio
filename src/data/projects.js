@@ -60,7 +60,9 @@ export const projects = [
       caption: 'Prototype walkthrough, about 23 seconds. A person signs up with their phone number and a texted 6-digit code, adds their name and a caregiver to contact, reads the privacy screen, then presses the power button to turn scam call protection on.',}, },
   { slug: 'eht', date: d('Oct 2025 – Jun 2026', 202606, '2025-10'), title: 'EHT', event: '', tab: 'work', description: soon },
   { slug: 'internal-tools', date: d('Oct 2025 – Dec 2025', 202512, '2025-10'), title: 'Internal Tools', event: '', tab: 'work', description: soon },
-  { slug: 'finder', date: d('Jul 2023 – Aug 2023', 202308, '2023-07'), title: 'Finder', event: 'Personal Project', tab: 'personal', description: soon },
+  { slug: 'finder', date: d('Jul 2023 – Aug 2023', 202308, '2023-07'), title: 'Finder', event: 'Personal Project', tab: 'personal', description: soon, media: {
+    poster: 'Finder.png', alt: 'Finder photo prototype',
+  },  },
   { slug: 'campsite-app', date: d('Sep 2026 – Dec 2026', 202612, '2026-09'), title: 'Campsite App', event: 'CMPUT 301', tab: 'school', description: 'A campsite app built for CMPUT 301, Introduction to Software Engineering at the University of Alberta.', media: {
       mp4: 'campsite.mp4',
       gif: 'campsite.gif',
