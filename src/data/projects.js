@@ -41,7 +41,9 @@ export const projects = [
     gif: 'wahkohtowin.gif',          // Optional: only needed if you want a GIF fallback
     alt: 'Wakhatowin prototype walkthrough showing ...',
     caption: 'Prototype walkthrough, about X seconds ...',}, title: 'Wâhkôhtowin', event: 'ColorStack 2026', tab: 'hack', description: soon },
-  { slug: 'ada hacks 2027', date: d('Dec 2026', 202612, '2026-12'), title: 'Ada Hacks', featuredTitle: 'AdaHacks 2027', event: 'Ada Hacks 2027', tab: 'work', description: soon, tagline: 'soon' },
+  { slug: 'ada hacks 2027', date: d('Dec 2026', 202612, '2026-12'), title: 'Ada Hacks', featuredTitle: 'AdaHacks 2027', event: 'Ada Hacks 2027', tab: 'work', description: soon, tagline: 'soon', media: {
+    poster: 'adahacks.png', alt: 'Ada Hacks not ready',
+  }, },
   { slug: 'kanatahub', date: d('Mar 2026', 202603, '2026-03'), title: 'KanataHub', event: 'AdaHacks 2026', tab: 'hack', description: soon, media: {
       mp4: 'kanatahub.mp4',
       gif: 'kanatahub.gif',
@@ -63,7 +65,9 @@ export const projects = [
   { slug: 'eht', date: d('Oct 2025 – Jun 2026', 202606, '2025-10'), title: 'EHT', event: '', tab: 'work', description: 'Web application that promotes innovation and internal networking pipelines for NAT.', media: {
     poster: 'EHT.png', alt: 'EHT photo prototype',
   },},
-  { slug: 'internal-tools', date: d('Oct 2025 – Dec 2025', 202512, '2025-10'), title: 'Internal Tools', event: '', tab: 'work', description: 'Web application used to access Blueprint components for the Software Engineering team.' },
+  { slug: 'internal-tools', date: d('Oct 2025 – Dec 2025', 202512, '2025-10'), title: 'Internal Tools', event: '', tab: 'work', description: 'Web application used to access Blueprint components for the Software Engineering team.', media: {
+    poster: 'strata.png', alt: 'Strata not ready',
+  }, },
   { slug: 'finder', date: d('Jul 2023 – Aug 2023', 202308, '2023-07'), title: 'Finder', event: 'Personal Project', tab: 'personal', description: 'An app to solve indecision about where to eat. ', media: {
     poster: 'Finder.png', alt: 'Finder photo prototype',
   },  },
