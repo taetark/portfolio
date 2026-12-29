@@ -39,7 +39,7 @@ export const projects = [
     gif: 'wahkohtowin.gif',          // Optional: only needed if you want a GIF fallback
     alt: 'Wakhatowin prototype walkthrough showing ...',
     caption: 'Prototype walkthrough, about X seconds ...',}, title: 'Wâhkôhtowin', event: 'ColorStack 2026', tab: 'hack', description: soon },
-  
+  { slug: 'ada hacks 2027', date: d('Dec 2026', 202612, '2026-12'), title: 'ada hacks 2027', featuredTitle: 'AdaHacks 2027', event: 'Ada Hacks 2027', tab: 'work', description: soon, tagline: 'soon' },
   { slug: 'kanatahub', date: d('Mar 2026', 202603, '2026-03'), title: 'KanataHub', event: 'AdaHacks 2026', tab: 'hack', description: soon, media: {
       mp4: 'kanatahub.mp4',
       gif: 'kanatahub.gif',
