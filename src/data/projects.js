@@ -31,7 +31,12 @@ export const projects = [
     description: 'Trustline is a platform made to protect older adults from deep-fake voice scams',
     tagline: 'An app focused on protecting older adults from deep-fake voice scams',
   },
-  { slug: 'haven', date: d('Feb 2026', 202602, '2026-02'), title: 'Haven', event: 'HackED 2026', tab: 'hack', description: 'Haven is a web app used to check how accessible a building is based on accessibility guides', tagline: 'Making homes in Canada more accessible to all audiences' },
+  { slug: 'haven', date: d('Feb 2026', 202602, '2026-02'), title: 'Haven', event: 'HackED 2026', tab: 'hack', description: 'Haven is a web app used to check how accessible a building is based on accessibility guides', tagline: 'Making homes in Canada more accessible to all audiences', media: {
+      mp4: 'haven.mp4',
+      gif: 'haven.gif',
+      poster: 'haven.png',
+      alt: 'Haven app prototype on laptop',
+      caption:'Protoype'} },
   { slug: 'guard-ready', date: d('Apr 2026', 202604, '2026-04'), title: 'Guard Ready', featuredTitle: 'GuardReady', event: 'DevCon 2026', tab: 'hack', description: soon, tagline: 'A web platform dedicated to helping ESL learners thrive in the security industry', media: {
     poster: 'guardready.png', alt: 'Guard Ready photo prototype',
   }, },
