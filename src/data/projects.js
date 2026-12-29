@@ -32,7 +32,9 @@ export const projects = [
     tagline: 'An app focused on protecting older adults from deep-fake voice scams',
   },
   { slug: 'haven', date: d('Feb 2026', 202602, '2026-02'), title: 'Haven', event: 'HackED 2026', tab: 'hack', description: 'Haven is a web app used to check how accessible a building is based on accessibility guides', tagline: 'Making homes in Canada more accessible to all audiences' },
-  { slug: 'guard-ready', date: d('Apr 2026', 202604, '2026-04'), title: 'Guard Ready', featuredTitle: 'GuardReady', event: 'DevCon 2026', tab: 'hack', description: soon, tagline: 'A web platform dedicated to helping ESL learners thrive in the security industry' },
+  { slug: 'guard-ready', date: d('Apr 2026', 202604, '2026-04'), title: 'Guard Ready', featuredTitle: 'GuardReady', event: 'DevCon 2026', tab: 'hack', description: soon, tagline: 'A web platform dedicated to helping ESL learners thrive in the security industry', media: {
+    poster: 'guardready.png', alt: 'Guard Ready photo prototype',
+  }, },
   { slug: 'wahkohtowin', date: d('May 2026', 202605, '2026-05'), media: {
     poster: 'wakhatowin-poster.png',   // Still frame shown when Reduce Motion is on or before video loads
     mp4: 'wahkohtowin.mp4',             // Plays automatically on Home, Projects, and Detail pages
