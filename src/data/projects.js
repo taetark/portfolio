@@ -58,7 +58,9 @@ export const projects = [
       poster: 'natsite-poster.png',
       alt: 'Trustline app prototype on a phone',
       caption: 'Prototype walkthrough, about 23 seconds. A person signs up with their phone number and a texted 6-digit code, adds their name and a caregiver to contact, reads the privacy screen, then presses the power button to turn scam call protection on.',}, },
-  { slug: 'eht', date: d('Oct 2025 – Jun 2026', 202606, '2025-10'), title: 'EHT', event: '', tab: 'work', description: 'Web application that promotes innovation and internal networking pipelines for NAT.' },
+  { slug: 'eht', date: d('Oct 2025 – Jun 2026', 202606, '2025-10'), title: 'EHT', event: '', tab: 'work', description: 'Web application that promotes innovation and internal networking pipelines for NAT.', media: {
+    poster: 'EHT.png', alt: 'EHT photo prototype',
+  },},
   { slug: 'internal-tools', date: d('Oct 2025 – Dec 2025', 202512, '2025-10'), title: 'Internal Tools', event: '', tab: 'work', description: 'Web application used to access Blueprint components for the Software Engineering team.' },
   { slug: 'finder', date: d('Jul 2023 – Aug 2023', 202308, '2023-07'), title: 'Finder', event: 'Personal Project', tab: 'personal', description: 'An app to solve indecision about where to eat. ', media: {
     poster: 'Finder.png', alt: 'Finder photo prototype',
