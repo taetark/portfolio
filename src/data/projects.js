@@ -59,7 +59,7 @@ export const projects = [
     poster: 'lint-poster.png', alt: 'Lint photo prototype',
   }, },
   { slug: 'lockedin', date: d('Jan 2026', 202601, '2026-01'), title: 'Lockedin', event: 'nwHacks 2026', tab: 'hack', description: 'A desktop app used to solve procrastination and help the person lock in', media: {
-    poster: 'Lockedin.png', alt: 'Lockedin photo prototype',
+    mp4: 'lockedin.mp4', poster: 'Lockedin.png', alt: 'Lockedin photo prototype',
   }, },
   { slug: 'natsite', date: d('Mar 2026 – Jun 2026', 202606, '2026-03'), title: 'NATSite', event: '', tab: 'work', description: 'NATSite is a website introducing NAT and is reworked every year to fit the theme of the new year.', media: {
       mp4: 'natsite.mp4',
@@ -68,7 +68,7 @@ export const projects = [
       alt: 'Trustline app prototype on a phone',
       caption: 'Prototype walkthrough, about 23 seconds. A person signs up with their phone number and a texted 6-digit code, adds their name and a caregiver to contact, reads the privacy screen, then presses the power button to turn scam call protection on.',}, },
   { slug: 'eht', date: d('Oct 2025 – Jun 2026', 202606, '2025-10'), title: 'EHT', event: '', tab: 'work', description: 'Web application that promotes innovation and internal networking pipelines for NAT.', media: {
-    poster: 'EHT.png', alt: 'EHT photo prototype',
+    mp4: 'eht.mp4',poster: 'EHT.png', alt: 'EHT photo prototype',
   },},
   { slug: 'internal-tools', date: d('Oct 2025 – Dec 2025', 202512, '2025-10'), title: 'Internal Tools', event: '', tab: 'work', description: 'Web application used to access Blueprint components for the Software Engineering team.', media: {
     poster: 'strata.png', alt: 'Strata not ready',
