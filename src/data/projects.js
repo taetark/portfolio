@@ -30,7 +30,7 @@ export const projects = [
     tab: 'hack',
     description: 'Trustline is a platform made to protect older adults from deep-fake voice scams',
     tagline: 'An app focused on protecting older adults from deep-fake voice scams',
-        meta: {
+    meta: {
       'Problem provider': 'CABHI community manager',
       Designed: 'Logo, branding, onboarding, home, settings, privacy and help',
       Role: 'Lead UX Designer'
@@ -126,12 +126,20 @@ export const projects = [
       },
     ],
   },
+  
   { slug: 'haven', date: d('Feb 2026', 202602, '2026-02'), title: 'Haven', event: 'HackED 2026', tab: 'hack', description: 'Haven is a web app used to check how accessible a building is based on accessibility guides', tagline: 'Making homes in Canada more accessible to all audiences', media: {
       mp4: 'haven.mp4',
       gif: 'haven.gif',
       poster: 'haven.png',
       alt: 'Haven app prototype on laptop',
-      caption:'Protoype'} },
+      caption:'Protoype'}, 
+      meta: {
+      'Stream': 'Software & Accessibility',
+      Designed: 'Logo, branding, onboarding, home, settings, privacy and help',
+      Role: 'Lead UX Designer'
+      // Timeline: 'add dates and length of each phase',
+      // Team: 'add team size and roles',
+    },},
   { slug: 'guard-ready', date: d('Apr 2026', 202604, '2026-04'), title: 'Guard Ready', featuredTitle: 'GuardReady', event: 'DevCon 2026', tab: 'hack', description: soon, tagline: 'A web platform dedicated to helping ESL learners thrive in the security industry', media: {
     poster: 'guardready.png', alt: 'Guard Ready photo prototype',
   }, },
