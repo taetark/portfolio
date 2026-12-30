@@ -33,6 +33,7 @@ export const projects = [
         meta: {
       'Problem provider': 'CABHI community manager',
       Designed: 'Logo, branding, onboarding, home, settings, privacy and help',
+      Role: 'Lead UX Designer'
       // Timeline: 'add dates and length of each phase',
       // Team: 'add team size and roles',
     },
