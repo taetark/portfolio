@@ -33,9 +33,9 @@ export const projects = [
     meta: {
       'Problem provider': 'CABHI community manager',
       Designed: 'Logo, branding, onboarding, home, settings, privacy and help',
-      Role: 'Lead UX Designer'
-      // Timeline: 'add dates and length of each phase',
-      // Team: 'add team size and roles',
+      Role: 'Lead UX Designer',
+      Timeline: '36 hour hackathon from Aug 8 - Aug 10',
+      Team: '6 members: Front End, Back End and UX Design',
     },
     sections: [
       {
@@ -136,13 +136,19 @@ export const projects = [
       meta: {
       'Stream': 'Software & Accessibility',
       Designed: 'Logo, branding, onboarding, home, settings, privacy and help',
-      Role: 'Lead UX Designer'
-      // Timeline: 'add dates and length of each phase',
-      // Team: 'add team size and roles',
+      Role: 'Lead UX Designer',
+      Timeline: '48 hour hackathon from Feb 20 - Feb 22',
+      Team: '5 members: Front End, Back End and UX Design'
     },},
   { slug: 'guard-ready', date: d('Apr 2026', 202604, '2026-04'), title: 'Guard Ready', featuredTitle: 'GuardReady', event: 'DevCon 2026', tab: 'hack', description: soon, tagline: 'A web platform dedicated to helping ESL learners thrive in the security industry', media: {
     poster: 'guardready.png', alt: 'Guard Ready photo prototype',
-  }, },
+  }, meta: {
+      'Problem Provider': 'Edmonton Unlimited',
+      Designed: 'Logo, branding, onboarding, home, settings, privacy and help',
+      Role: 'UX Consultant & Guide',
+      Timeline: '36 hour hackathon from April 24 - April 25',
+      Team: '6 members: Front End, Back End, Business',
+    }, },
   { slug: 'wahkohtowin', date: d('May 2026', 202605, '2026-05'), media: {
     poster: 'wakhatowin-poster.png',   // Still frame shown when Reduce Motion is on or before video loads
     mp4: 'wahkohtowin.mp4',             // Plays automatically on Home, Projects, and Detail pages
