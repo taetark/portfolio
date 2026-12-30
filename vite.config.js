@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// base './' lets the site work from any GitHub Pages address
-export default defineConfig({ base: './', plugins: [react()] })
+// base '/' = the site lives at the top of the domain (Vercel)
+export default defineConfig({ base: '/', plugins: [react()] })
