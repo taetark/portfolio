@@ -30,6 +30,99 @@ export const projects = [
     tab: 'hack',
     description: 'Trustline is a platform made to protect older adults from deep-fake voice scams',
     tagline: 'An app focused on protecting older adults from deep-fake voice scams',
+        meta: {
+      'Problem provider': 'CABHI community manager',
+      Designed: 'Logo, branding, onboarding, home, settings, privacy and help',
+      // Timeline: 'add dates and length of each phase',
+      // Team: 'add team size and roles',
+    },
+    sections: [
+      {
+        heading: 'Overview',
+        text: [
+          `Designing a simple, trustworthy way to help older adults guard against deepfake voice scams.`,
+          `Trustline began at NAT Ignite 2025. Our problem provider, a community manager for older adults at CABHI, brought us the challenge. I designed the logo, branding, onboarding, home screen, settings and privacy and help pages so our front-end team had designs to build from.`,
+        ],
+      },
+      {
+        heading: 'The problem',
+        text: [
+          `Older adults are struggling with deepfake voice scams. The app had to protect them while feeling simple and safe to use. Our problem provider works with older adults regularly and asked for something simple with a clear call to action.`,
+        ],
+      },
+      {
+        heading: 'Constraints',
+        bullets: [
+          `Accessibility: readable text, high contrast and possible motor difficulties.`,
+          `Onboarding drop-off: frustration could lead older adults to give up.`,
+          `Two audiences: older adults and their caregivers.`,
+          `Time: we had to settle some designs before everyone was fully satisfied.`,
+        ],
+      },
+      {
+        heading: 'Exploration and branding',
+        text: [
+          `A teammate brainstormed an early vision for the app and found an existing VPN component. I chose to build my own, shaped around our audience’s need for simplicity.`,
+          `I started with the logo. I made three samples, and after the team’s research also pointed to a shield, I designed a shield with a T. I had seen shields most often among scam prevention apps.`,
+          `I chose a deep blue after researching trust symbolism, looking at big brands, drawing on personal experience and asking teammates. Our problem provider advised high contrast.`,
+        ],
+      },
+      {
+        heading: 'Key decision: a home screen that is easy to act on',
+        text: [
+          `Many VPN apps I studied put the main button in the middle. I moved ours lower to make it easier to reach for people who may have motor difficulties.`,
+          `Our problem provider suggested adding context. I added a prompt pointing to the button, a connected or not connected status and supporting text, so users could tell whether protection was on. I also added a timer showing how long it had been on.`,
+          `The screen felt very empty at first. I kept the white space to give the important elements room. Settings went in the familiar top-right corner, and a “Hello, [name]” greeting made the app feel warmer. We considered an orange hover state but chose blue for consistency.`,
+        ],
+      },
+      {
+        heading: 'Key decision: low-friction onboarding',
+        text: [
+          `We chose phone verification over email, since our problem provider advised it and phones can offer to fill in the code. We used six digits, following standard practice and her recommendation.`,
+          `I added headers and plain-language explanations, and asked for first and last name to personalize the app.`,
+        ],
+      },
+      {
+        heading: 'Key decision: privacy up front',
+        text: [
+          `Trust was central to the problem, so I put privacy in onboarding. I studied VPN and scam call apps and privacy laws, used icons in our brand colour and highlighted the Privacy Policy and Terms of Service. I aimed for language that was easy to understand while still reading as formal and credible.`,
+        ],
+      },
+      {
+        heading: 'Key decision: including caregivers',
+        text: [
+          `Most of our audience had a caregiver. We collected the caregiver’s phone number as an emergency contact who would receive a text. The step could be skipped by anyone without a caregiver or who preferred not to add one.`,
+        ],
+      },
+      {
+        heading: 'Key decision: simpler settings and help',
+        text: [
+          `A traditional settings page felt like too much to take in, so I kept only what was needed: edit profile at the top, then notifications, privacy statement, help center and report a problem, with log out and deactivate last.`,
+          `The help center is a single FAQ with a link to report a problem. Instead of a form, we provided a phone number, because our problem provider said older users would rather call.`,
+        ],
+      },
+      {
+        heading: 'The hardest trade-off: one profile, two people',
+        text: [
+          `My first idea was to show the user’s profile, with a button to switch to the caregiver’s. Our problem provider felt switching back and forth would be too much work, so I combined them.`,
+          `The result was crowded, and most of my teammates agreed. A dividing line helped separate the two, but did not fully solve it. We kept the design because of time and because we had not agreed on a better one.`,
+        ],
+      },
+      {
+        heading: 'Outcome',
+        text: [
+          `After designing Trustline, we surveyed older adults on whether they would use it. The surveys measured interest in using the app; we did not test how easily people could use the design, and our reach was limited.`,
+          // add how many people responded, what you asked and what they said
+        ],
+      },
+      {
+        heading: 'Reflection',
+        text: [
+          `Most of what I learned was about accessibility and empathetic design. Designing for older adults meant taking needs like motor difficulties, contrast and clear context seriously, without treating them like children. My goal was an app that is clear and supportive while still respecting that its users are capable adults.`,
+          `As a next step, I would watch older adults try tasks such as turning protection on and finding the caregiver’s details, to see where the design helps and where it gets in the way.`,
+        ],
+      },
+    ],
   },
   { slug: 'haven', date: d('Feb 2026', 202602, '2026-02'), title: 'Haven', event: 'HackED 2026', tab: 'hack', description: 'Haven is a web app used to check how accessible a building is based on accessibility guides', tagline: 'Making homes in Canada more accessible to all audiences', media: {
       mp4: 'haven.mp4',
