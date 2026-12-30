@@ -39,20 +39,21 @@ export const projects = [
     },
     sections: [
       {
-        heading: 'Overview',
+        heading: 'Overview of Trustline',
         text: [
           `Designing a simple, trustworthy way to help older adults guard against deepfake voice scams.`,
           `Trustline began at NAT Ignite 2025. Our problem provider, a community manager for older adults at CABHI, brought us the challenge. I designed the logo, branding, onboarding, home screen, settings and privacy and help pages so our front-end team had designs to build from.`,
         ],
       },
       {
-        heading: 'The problem',
+        heading: 'What was the problem?',
         text: [
-          `Older adults are struggling with deepfake voice scams. The app had to protect them while feeling simple and safe to use. Our problem provider works with older adults regularly and asked for something simple with a clear call to action.`,
+          `Older adults are struggling with deepfake voice scams. The app had to protect them while feeling simple and safe to use. 
+          Our problem provider works with older adults regularly and asked for something simple with a clear call to action to make sure it isn't overwhelming.`,
         ],
       },
       {
-        heading: 'Constraints',
+        heading: 'What were some constraints that I ran into',
         bullets: [
           `Accessibility: readable text, high contrast and possible motor difficulties.`,
           `Onboarding drop-off: frustration could lead older adults to give up.`,
@@ -61,7 +62,7 @@ export const projects = [
         ],
       },
       {
-        heading: 'Exploration and branding',
+        heading: 'How did I explore and brand?',
         text: [
           `A teammate brainstormed an early vision for the app and found an existing VPN component. I chose to build my own, shaped around our audience’s need for simplicity.`,
           `I started with the logo. I made three samples, and after the team’s research also pointed to a shield, I designed a shield with a T. I had seen shields most often among scam prevention apps.`,
