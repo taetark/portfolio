@@ -144,7 +144,7 @@ export const projects = [
     poster: 'guardready.png', alt: 'Guard Ready photo prototype',
   }, meta: {
       'Problem Provider': 'Edmonton Unlimited',
-      Designed: 'Logo, branding, onboarding, home, settings, privacy and help',
+      Designed: 'None but I provided guidance for UX and critiques of Design Systems',
       Role: 'UX Consultant & Guide',
       Timeline: '36 hour hackathon from April 24 - April 25',
       Team: '6 members: Front End, Back End, Business',
@@ -190,7 +190,14 @@ export const projects = [
       gif: 'campsite.gif',
       poster: 'campsite-poster.png',
       alt: 'Trustline app prototype on a phone',
-      caption: 'Prototype walkthrough, about 23 seconds. A person signs up with their phone number and a texted 6-digit code, adds their name and a caregiver to contact, reads the privacy screen, then presses the power button to turn scam call protection on.',}, },
+      caption: 'Prototype walkthrough, about 23 seconds. A person signs up with their phone number and a texted 6-digit code, adds their name and a caregiver to contact, reads the privacy screen, then presses the power button to turn scam call protection on.',},
+    meta: {
+      'Problem Provider': 'CMPUT 301 Professors & TAs',
+      Designed: 'Design Systems, Logo, Branding and Wireframes',
+      Role: 'UX Designer and Front End Engineer',
+      Timeline: 'Project from September 2026-Nov 2026',
+      Team: '6 members: UI, Back End Systems',
+    }, },
 ]
 
 export const featuredSlugs = ['trustline', 'haven', 'guard-ready']
