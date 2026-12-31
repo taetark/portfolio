@@ -6,6 +6,7 @@ import Projects from './pages/Projects.jsx'
 import ProjectDetail from './pages/ProjectDetail.jsx'
 import ComingSoon from './pages/ComingSoon.jsx'
 import NotFound from './pages/NotFound.jsx'
+import Resume from './pages/Resume.jsx'
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
         <Route path="projects" element={<Projects />} />
         <Route path="projects/:slug" element={<ProjectDetail />} />
         <Route path="coming-soon" element={<ComingSoon />} />
+        <Route path="resume" element={<Resume />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

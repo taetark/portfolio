@@ -10,6 +10,7 @@ export default function Nav() {
       <NavLink to="/" end>HOME</NavLink>
       <NavLink to="/about">ABOUT</NavLink>
       <NavLink to="/projects">PROJECTS</NavLink>
+      <NavLink to="/resume">RESUME</NavLink>
       <a href="#contact" onClick={goContact}>CONTACT</a>
     </nav>
   )
