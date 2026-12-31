@@ -204,3 +204,4 @@ html[data-motion=on] .tabs button { transition: color .3s; }
 .case-fig { margin: 28px 0 0; }
 .case-fig img { display: block; width: 100%; height: auto; border-radius: 24px; background: var(--ph); }
 .case-fig figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; }
+.footer-smiski { display: block; width: 130px; height: auto; margin: 0 auto 12px; }
