@@ -67,7 +67,7 @@ export const projects = [
           `A teammate brainstormed an early vision for the app and found an existing VPN component. I chose to build my own, shaped around our audience’s need for simplicity.`,
           `I started with the logo. I made three samples, and after the team’s research also pointed to a shield, I designed a shield with a T. I had seen shields most often among scam prevention apps.`,
           `I chose a deep blue after researching trust symbolism, looking at big brands, drawing on personal experience and asking teammates. Our problem provider advised high contrast.`,
-        ],
+        ], images: [{ src: 'Trustline_Inspo.png', alt: 'Describe what the picture shows', caption: 'The three early logo samples and the final shield' }],
       },
       {
         heading: 'Key decision: a home screen that is easy to act on',
