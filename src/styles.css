@@ -225,3 +225,10 @@ html[data-motion=on] .tabs button { transition: color .3s; }
   [data-reveal], .rise { opacity: 1 !important; transform: none !important; animation: none !important; }
   .res-sec { break-inside: avoid; margin-bottom: 28px; }
 }
+
+/* menu that fits every screen width */
+nav { flex-wrap: wrap; gap: 6px clamp(16px, 3.5vw, 44px); padding: 40px 12px 24px; }
+nav a { padding: 8px 2px; }
+@media (max-width: 640px) {
+  nav { font-size: 14px; gap: 2px 18px; padding-top: 76px; }
+}
