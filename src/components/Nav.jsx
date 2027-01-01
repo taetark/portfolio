@@ -10,7 +10,7 @@ export default function Nav() {
       <NavLink to="/" end>HOME</NavLink>
       <NavLink to="/about">ABOUT</NavLink>
       <NavLink to="/projects">PROJECTS</NavLink>
-      <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Resume (PDF, opens in a new tab)">RESUME</a>
+      <a href="/Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Resume (PDF, opens in a new tab)">RESUME</a>
       <a href="#contact" onClick={goContact}>CONTACT</a>
     </nav>
   )
