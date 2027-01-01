@@ -217,14 +217,6 @@ html[data-motion=on] .tabs button { transition: color .3s; }
 .res-aside { margin: 2px 0 0; white-space: nowrap; font: 600 14px 'Host Grotesk', sans-serif; color: var(--navy-text); }
 @media (max-width: 600px) { .res-item { flex-direction: column; gap: 2px; } .res-aside { white-space: normal; } }
 
-/* clean printing / "Save as PDF" from the browser */
-@media print {
-  .a11y, nav, #contact, .res-actions { display: none !important; }
-  body { background: #fff !important; color: #000 !important; zoom: 1 !important; }
-  .wrap { padding: 0 !important; }
-  [data-reveal], .rise { opacity: 1 !important; transform: none !important; animation: none !important; }
-  .res-sec { break-inside: avoid; margin-bottom: 28px; }
-}
 
 /* menu that fits every screen width */
 nav { flex-wrap: wrap; gap: 6px clamp(16px, 3.5vw, 44px); padding: 40px 12px 24px; }
